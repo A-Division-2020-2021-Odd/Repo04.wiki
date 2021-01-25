@@ -1,4 +1,4 @@
-# Information Gathering
+
 
 |Sl No| URL/internet Link address |Describe this solution and state working principle| List the Mechanical components |List the Electronic components| What all does the product do? List is functions|
 |-----|---------------------------|--------------------------|---------------|---------------|--------------------|
