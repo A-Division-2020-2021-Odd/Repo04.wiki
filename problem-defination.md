@@ -5,7 +5,7 @@ NEED STATMENT:AUTOMATIC STACKING MACHINE
 2.people who are packaging the soap in the boxes and put it near the stacking machine
 
 
- 3.QUESTIONS AND ANSWERS FOR USER 1:
+ *QUESTIONS AND ANSWER FOR USER 1
 |FRAME THE QUESTION AND ASK YOUR PARTNER|          ANSWER                    | OBJ     | CONS    |FUN   |
 |---------------------------------------|------------------------------------|---------|---------|------|
 |How many boxes of soap it can stack it can stack in a minute    |5 boxes|            |yes|
@@ -14,7 +14,7 @@ NEED STATMENT:AUTOMATIC STACKING MACHINE
 |what must be the size of machine?|1.5 sq feet|                                        |YES|
 |What qualities you want in your machine?|It should work quickly|yes|  |  |
 
-4.QUESTIONS AND ANSWER FOR USER 2:
+*QUESTIONS AND ANSWER FOR USER 2:
 
 |FRAME THE QUESTION AND ASK YOUR PARTNER|          ANSWER                    | OBJ     | CONS    |FUN   |
 |---------------------------------------|------------------------------------|---------|---------|------|
@@ -38,7 +38,7 @@ NEED STATMENT:AUTOMATIC STACKING MACHINE
 |4|it wont take more than 1.5 sq feet of space|
 |5|The cost of machine is not more than 2000|
 
-7.CONSOLIDATE USERS  FOR BOTH USERS
+7.CONSOLIDATE FUNCTIONS FOR BOTH USERS
 |SLNO|LIST ALL THE FUNCTIONS |USER GROUP|WRITE (common,contridictory,unique)|
 |----|-----------------------|----------|-----------------------------------|
 |1|It will hold the machine tight so that it wont be slip|
